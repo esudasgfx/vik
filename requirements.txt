@@ -1,0 +1,6 @@
+viktor
+python-dotenv
+google-genai
+instructor[google-genai]
+pillow
+plotly
